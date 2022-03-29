@@ -13,7 +13,7 @@ This app calculates credit score for provided ethereum address based on multiple
 * Loans with **10%** wage - calculate score based on Aave borrowing, repaying and liquidations for address. It uses 3 factors: if first loan was taken >= 1 year ago, if there was any liquidations and which % of borrowings was repayed. Those 3 factors are in range <0,1> and are multiplied by each other and 1000.
 * Twitter with **10%** wage - measures number of twitter followers for twitter account connected with CyberConnect. Addresses with > 30 followers get 1000.
 * POAPs with **5%** wage - measures POAPs holdings - each POAP is multiplied by number of days which is held, those numbers are summed and if number is > 365 - address get 1000.
-* Friends social with **10%** wage
+* Friends social with **10%** wage - it takes all CyberConnect friends of address and calculate score for them (it uses all metrics except this one). Returned number is average of friend's scores.
 
 ### Further ideas:
 
