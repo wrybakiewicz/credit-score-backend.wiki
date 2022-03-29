@@ -8,7 +8,8 @@ This app calculates credit score for provided ethereum address based on multiple
 
 ### Implemented indicators:
 * Address Lifetime with **25%** wage - measures lifespan of address based on first executed transaction. Addresses older than 365 days gets 1000. Every addresses with lifespan between 0-365 days gets its proportional score eg 100 days - 274, 200 days - 574 etc. 
-* Token holdings with **30%** wage - measures address token holdings from last 30 days. 1000 score is received by addresses which holds >= 100k$ in last 30 days (it means that address can hold 100k$ for 1 day or hold 3,33k$ for 30 days). Every amount between 0-100k$ get it's proportional score.
+* Token holdings with **30%** wage - measures address token holdings from last 30 days. 1000 score is received by addresses which holds >= 100k$ of tokens in last 30 days (it means that address is holding eg. 100k$ for 1 day or eg. 3,33k$ for 30 days). Every amount between 0-100k$ get it's proportional score.
+
 
 
 ### Further ideas:
