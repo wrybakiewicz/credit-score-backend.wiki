@@ -20,6 +20,13 @@ This app calculates credit score for provided ethereum address based on multiple
 ### Deployment:
 App is deployed on AWS using Amplify for frontend and Elastic Beanstalk for backend.
 
-### Integrations:
+### Integrated APIs:
+* Address Lifetime - Etherscan
+* Social - CyberConnect
+* Token holdings - Covalent
+* Loans - The Graph with Aave subgraph
+* Twitter - CyberConnect, Twitter
+* POAPs - POAP
+* Friends social - CyberConnect
 
 ### Example addresses to check
