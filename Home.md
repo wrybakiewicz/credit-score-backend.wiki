@@ -16,7 +16,9 @@ This app calculates credit score for provided ethereum address based on multiple
 * Friends social with **10%** wage - it takes all CyberConnect friends of address and calculate score for them (it uses all metrics except this one). Returned number is average of friend's scores.
 
 ### Potential improvements:
-
+* implementing more DeFi indicators based on: Uniswap, Sushiswap, Synthetix, Curve, Balancer, Yearn, etc.
+* implementing NFT indicators
+* implement DAO indicator based on address activity in DAOs - eg. by using Snapshot voting history
 
 ### Further ideas:
 
