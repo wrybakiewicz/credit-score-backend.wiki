@@ -15,6 +15,9 @@ This app calculates credit score for provided ethereum address based on multiple
 * POAPs with **5%** wage - measures POAPs holdings - each POAP is multiplied by number of days which is held, those numbers are summed and if number is > 365 - address get 1000.
 * Friends social with **10%** wage - it takes all CyberConnect friends of address and calculate score for them (it uses all metrics except this one). Returned number is average of friend's scores.
 
+### Potential improvements:
+
+
 ### Further ideas:
 
 ### Deployment:
