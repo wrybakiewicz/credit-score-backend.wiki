@@ -28,5 +28,3 @@ App is deployed on AWS using Amplify for frontend and Elastic Beanstalk for back
 * Twitter - CyberConnect, Twitter
 * POAPs - POAP
 * Friends social - CyberConnect
-
-### Example addresses to check
