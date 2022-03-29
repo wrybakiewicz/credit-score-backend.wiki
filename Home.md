@@ -10,7 +10,7 @@ This app calculates credit score for provided ethereum address based on multiple
 * Address Lifetime with **25%** wage - measures lifespan of address based on first executed transaction. Addresses older than 365 days gets 1000. Every addresses with lifespan between 0-365 days gets its proportional score eg 100 days - 274, 200 days - 574 etc. 
 * Token holdings with **30%** wage - measures address token holdings from last 30 days. 1000 score is received by addresses which holds >= 100k$ of tokens in last 30 days (it means that address is holding eg. 100k$ for 1 day or eg. 3,33k$ for 30 days). Every amount between 0-100k$ get it's proportional score.
 * Loans with **10%** wage - calculate score based on Aave borrowing, repaying and liquidations for address. It uses 3 factors: if first loan was taken >= 1 year ago, if there was any liquidations and which % of borrowings was repayed. Those 3 factors are in range <0,1> and are multiplied by each other and 1000
-
+*
 
 
 ### Further ideas:
@@ -19,3 +19,5 @@ This app calculates credit score for provided ethereum address based on multiple
 App is deployed on AWS using Amplify for frontend and Elastic Beanstalk for backend.
 
 ### Integrations:
+
+### Example addresses to check
