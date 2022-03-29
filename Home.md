@@ -1,4 +1,4 @@
-### Description
+### Credit Score System
 
 This doc is describing functionalities of Credit Score System created in:
 * [Backend](https://github.com/wrybakiewicz/credit-score-backend)
