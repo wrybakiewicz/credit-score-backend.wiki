@@ -1,3 +1,5 @@
+### Description
+
 This doc is describing functionalities of Credit Score System created in:
 * [Backend](https://github.com/wrybakiewicz/credit-score-backend)
 * [Frontend](https://github.com/wrybakiewicz/credit-score-frontend)
@@ -7,9 +9,9 @@ This app calculates credit score for provided ethereum address based on multiple
 ### Implemented indicators:
 * Address Lifetime - measures lifespan of address based on first executed transaction. 
 
-Further ideas:
+### Further ideas:
 
 ### Deployment:
 App is deployed on AWS using Amplify for frontend and Elastic Beanstalk for backend.
 
-Integrations:
+### Integrations:
