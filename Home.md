@@ -38,3 +38,7 @@ App is deployed on AWS using Amplify for frontend and Elastic Beanstalk for back
 * Twitter - CyberConnect, Twitter
 * POAPs - POAP
 * Friends social - CyberConnect
+
+### Example addresses to calculate credit score
+0xA0Cf024D03d05303569bE9530422342E1cEaF480 (have connected twitter & friends on CyberConnect)
+0x660f26fbc540ec5def5639a7a6018869298590cc (have POAPs)
