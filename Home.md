@@ -20,11 +20,11 @@ This app calculates credit score for provided ethereum address based on multiple
 ### Potential improvements:
 * implementing more DeFi indicators based on: Uniswap, Sushiswap, Synthetix, Curve, Balancer, Yearn, etc.
 * implementing NFT indicators
-* implement DAO indicator based on address activity in DAOs - eg. by using Snapshot voting history
+* implement DAO indicator based on the address activity in DAOs - eg. by using Snapshot voting history
 
 ### Further ideas:
 In our view, project can be developed further in one of the two directions
-* transfering credit score on-chain to be used in no collateral loans protocol - as it's a number that everyone can calculated because code is open sourced - is's possible to build an oracle to have it on-chain
+* transfering credit score on-chain to be used in no collateral loans protocol - as it's a number that everyone can calculated because the code is open source - it's possible to build an oracle to have it on-chain
 * provide services for communities - many whitelists in crypto projects are spammed by bots and allowing only people with some minimum score may resolve this issue
 
 ### Deployment:
