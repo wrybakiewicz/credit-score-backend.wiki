@@ -1,6 +1,6 @@
 ### Credit Score System
 
-Public URL: [cryptoscore.me](cryptoscore.me)
+Public URL: [cryptoscore.me](https://www.cryptoscore.me/)
 
 This doc is describing functionalities of Credit Score System created in:
 * [Backend](https://github.com/wrybakiewicz/credit-score-backend)
