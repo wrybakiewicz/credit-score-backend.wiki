@@ -40,6 +40,10 @@ App is deployed on AWS using Amplify for frontend and Elastic Beanstalk for back
 * Friends social - CyberConnect
 
 ### Example addresses to calculate credit score
-0xA0Cf024D03d05303569bE9530422342E1cEaF480 (have connected twitter & friends on CyberConnect)
-0x660f26fbc540ec5def5639a7a6018869298590cc (have POAPs)
-0x0005f124d6a49c29764b1db08546108ca0afeb68 (have loans history)
+* 0xA0Cf024D03d05303569bE9530422342E1cEaF480 (have connected twitter & friends on CyberConnect)
+* 0x660f26fbc540ec5def5639a7a6018869298590cc (have POAPs)
+* 0x0005f124d6a49c29764b1db08546108ca0afeb68 (have loans history)
+
+### Addresses of builders of this project (for Gitcoin reward)
+* 0xA0Cf024D03d05303569bE9530422342E1cEaF480
+* 0xF07D745Abb3AF5610A1ce1EC00770Ad89f51719a
