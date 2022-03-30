@@ -46,3 +46,4 @@ App is deployed on AWS using Amplify for frontend and Elastic Beanstalk for back
 ### Addresses of builders of this project (for Gitcoin reward)
 * 0xA0Cf024D03d05303569bE9530422342E1cEaF480
 * 0xF07D745Abb3AF5610A1ce1EC00770Ad89f51719a
+* 0x367c0c6015415a3Ce80D4fC3956A75538c6c696b
